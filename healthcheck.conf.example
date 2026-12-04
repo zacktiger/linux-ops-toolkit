@@ -1,0 +1,11 @@
+# Copy to /etc/healthcheck.conf (owned by root) and edit. Plain bash variables.
+DISK_WARN=80          # % used
+DISK_CRIT=90
+MEM_WARN=20           # % available
+MEM_CRIT=10
+LOAD_WARN=1.0         # load per CPU core
+LOAD_CRIT=2.0
+PROCESSES=(cron)      # must be running
+PORTS=(22)            # must be listening (TCP)
+URLS=()               # must answer 2xx/3xx, e.g. (http://localhost:8080/health)
+JSON_LOG=/var/log/healthcheck.jsonl

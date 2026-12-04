@@ -1,0 +1,6 @@
+[Unit]
+Description=Host health check (disk, memory, load, processes, ports, URLs)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/healthcheck.sh /etc/healthcheck.conf
